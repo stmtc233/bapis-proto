@@ -1,7 +1,7 @@
 {
   "apk_url": "https://dl.hdslb.com/mobile/latest/android_tv_yst/iBiliTV-master.apk",
   "package_name": "com.xiaodianshi.tv.yst",
-  "apk_sha256": "bdee21c78d4da7ebac8a9030292f41be005a50950fad844a18cecd350023209e",
-  "version_code": "109000",
-  "version_name": "1.9.0"
+  "apk_sha256": "a073c516420943aee882229e3f7fa5f132e80d700cbd5975b336b2cae60ddef1",
+  "version_code": "109001",
+  "version_name": "1.9.0.1"
 }

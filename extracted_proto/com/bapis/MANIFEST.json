@@ -1,11 +1,11 @@
 {
   "sourceRoot": "/home/runner/work/bapis-proto/bapis-proto/decompiled/sources/com/bapis",
-  "generatedAt": "2026-11-21T10:21:13.766Z",
-  "messageCount": 787,
+  "generatedAt": "2026-12-10T17:23:09.534Z",
+  "messageCount": 788,
   "topLevelEnumCount": 50,
   "packageCount": 37,
   "serviceCount": 35,
-  "rpcCount": 98,
+  "rpcCount": 99,
   "apkServiceCount": 35,
   "catalogServiceCount": 0,
   "skippedCatalogRpcCount": 0
