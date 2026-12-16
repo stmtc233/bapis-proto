@@ -1,8 +1,8 @@
 {
   "sourceRoot": "/home/runner/work/bapis-proto/bapis-proto/decompiled/sources/com/bapis",
-  "generatedAt": "2026-12-09T15:09:03.309Z",
-  "messageCount": 4540,
-  "topLevelEnumCount": 569,
+  "generatedAt": "2026-12-16T13:38:27.734Z",
+  "messageCount": 4576,
+  "topLevelEnumCount": 568,
   "packageCount": 140,
   "serviceCount": 85,
   "rpcCount": 482,
